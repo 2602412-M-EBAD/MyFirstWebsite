@@ -1,0 +1,66 @@
+
+body {
+    background-color: #eeeeee;
+    font-family: Arial;
+    margin: 0;
+}
+
+header {
+    background-color: #234e70;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: #f4b942;
+    padding: 15px;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: white;
+}
+
+main {
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+    text-align: center;
+}
+
+footer {
+    background-color: #234e70;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+#about img {
+    width: 150px;
+    height: 150px;
+    display: block;
+    margin: 10px auto;
+    object-fit: cover;
+}
+
+footer a {
+    color: white;
+    margin: 10px;
+}
+
+@media screen and (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    main {
+        margin: 10px;
+    }
+}
